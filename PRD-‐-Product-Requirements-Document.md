@@ -23,7 +23,7 @@ _What did the research team gather_
 
 
 # Open Questions
-_If any other teams need to answer/approve something. _
+_If any other teams need to answer/approve something._
 
 
 # Privacy approval
