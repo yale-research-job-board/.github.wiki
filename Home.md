@@ -1,1 +1,1 @@
-Welcome to the .github wiki!
+All documentation should go in these Wiki page to make communication and project handoff smooth. No OneDrives, Google Drives, etc
