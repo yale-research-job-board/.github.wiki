@@ -1,7 +1,7 @@
 # Information and How To
 * Responsibilities will rotate based on availability, resources, willingness to learn, etc
 * Please delegate yourselves accordingly if there is space. Add your name and GitHub username
-# This is a list of leads, and the team will be formed at their discretion. Additionally, the team will include members who will serve as observers alongside active participants
+* This is a list of leads, and the team will be formed at their discretion. Additionally, the team will include members who will serve as observers alongside active participants
 * This list below just shows the leads for that specific section. For DRI for specific tasks within that section, see project planning page (Please consider the task timelines when making your selection)
 
 
