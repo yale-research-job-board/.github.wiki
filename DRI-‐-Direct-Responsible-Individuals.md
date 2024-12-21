@@ -7,7 +7,7 @@
 
 # PM Team (1-2 leads) - (Rotating PMs - this is the initial group of PMs)
 1. Ash @fraxinus1098
-2. 
+2. Nicola @nicolayux
 
 # PRD Team (1-4 leads)
 1. Ash @fraxinus1098
