@@ -10,11 +10,11 @@
 # PRD Team (1-4 leads)
 1. Ash @fraxinus1098
 2. Yashswi @Yashswijain
-3. Dikshita @dikshita-gndikshita-gn
+3. Dikshita @dikshita-gn
 4. 
 
 # Design Team (1-2 leads)
-1. 
+1. Dikshita @dikshita-gn
 2. 
 
 # Dev Team (1-2 leads)
