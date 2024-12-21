@@ -1,5 +1,6 @@
 # All recordings will be posted here
 * 12/19/2020 - [Project Kickoff](https://yale.zoom.us/rec/share/E4fIxoah9F21TUWpBve6VgEXswX3MvZxmi0KISSGHSaMin54MVJnZN5nnmFVoJdL.Oq7-hDwoOj--ywy9)
+
 The team discussed the development of a research job board for Tristan Botello, with a focus on creating a minimal viable product (MVP) that can be easily carried forward by developers. They also discussed the use of various tools and platforms, including Terraform, Ansible, Django, Docker, and GitHub, for the project's development. The team also emphasized the importance of understanding the existing job boards and conducting interviews with the professor to clarify the project's objectives and requirements.
 
 1. Yashswi to lead the Product Requirements Document (PRD) team and conduct an initial interview with Professor Tristan to understand his motivation and goals for the job board project.
