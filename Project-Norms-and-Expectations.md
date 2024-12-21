@@ -12,7 +12,7 @@ This page outlines how we'll work together to build something amazing over winte
 
 ## How We Communicate
 
-### GitHub Discussions - Our Main Hub
+### [GitHub Discussions - Our Main Hub](https://github.com/orgs/yale-research-job-board/discussions)
 - **All project questions go in GitHub Discussions**
 - Browse existing discussions before posting - someone might have already asked your question
 - Use clear titles for your questions (Good: "How do I update my local repository?" Bad: "Help!")
@@ -31,7 +31,7 @@ This page outlines how we'll work together to build something amazing over winte
 - Check the Wiki before asking questions - your answer might be there
 - Technical details are in the "Technical Architecture" Wiki page
 
-### Task Management
+### [Task Management - GitHub Projects](https://github.com/orgs/yale-research-job-board/projects/1/views/1)
 - All tasks are tracked in GitHub Projects
 - Feel free to volunteer for tasks that interest you
 - If you're stuck, ask for help in Discussions
@@ -40,10 +40,10 @@ This page outlines how we'll work together to build something amazing over winte
 # How to Contribute
 
 ### Basic Workflow
-1. Pick a task from GitHub Projects
+1. Pick a task from GitHub Projects and assign yourself
 2. Create a new branch for your work (if coding related)
 3. Make your changes
-4. Submit a Pull Request (PR)
+4. Submit a Pull Request (PR) (if coding related)
 5. Respond to any feedback
 6. Celebrate when your code gets merged! 🎉
 
