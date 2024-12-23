@@ -13,7 +13,7 @@
 1. Ash @fraxinus1098
 2. Yashswi @Yashswijain
 3. Dikshita @dikshita-gn
-4. 
+4. Yeemon Thant @yfluence
 
 # Design Team (1-2 leads)
 1. Dikshita @dikshita-gn
