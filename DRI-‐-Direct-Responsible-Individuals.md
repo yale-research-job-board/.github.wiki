@@ -19,10 +19,6 @@
 1. Dikshita @dikshita-gn
 2. 
 
-# Dev Team (1-2 leads)
-1. 
-2. 
-
-# Test Team (1-2 leads)
-1. 
-2. 
+# Dev & Test Team (1-2 leads)
+1. Yashswi Jain @Yashswijain
+2. Dikshita @dikshita-gn
